@@ -1,0 +1,18 @@
+[
+  {
+    "name": "TechCrunch AI",
+    "type": "rss",
+    "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+  },
+  {
+    "name": "VentureBeat AI",
+    "type": "rss",
+    "url": "https://venturebeat.com/category/ai/feed/"
+  },
+  {
+    "name": "MIT Technology Review AI",
+    "type": "rss",
+    "url": "https://www.technologyreview.com/feed/"
+  }
+]
+

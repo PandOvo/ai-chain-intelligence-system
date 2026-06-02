@@ -1,0 +1,69 @@
+[
+  {
+    "name": "Northstar Compute",
+    "website": "https://example.com/northstar-compute",
+    "description": "提供 GPU 集群托管、推理加速与训练运维平台，面向模型创业公司和企业 AI 团队。",
+    "stage": "Series B",
+    "founded_year": 2021,
+    "founders": "前云计算平台工程负责人、芯片系统架构师",
+    "business_model": "按 GPU 小时、托管服务费和企业 SLA 收费",
+    "tags": ["compute", "ai_infra"],
+    "source_url": "https://example.com/demo"
+  },
+  {
+    "name": "VectorLake",
+    "website": "https://example.com/vectorlake",
+    "description": "面向企业知识库的向量数据库和 RAG 检索评测平台，支持权限隔离、召回评估和问答审计。",
+    "stage": "Series A",
+    "founded_year": 2022,
+    "founders": "搜索基础设施工程师、前数据平台产品负责人",
+    "business_model": "SaaS 订阅、私有化部署和用量计费",
+    "tags": ["rag", "ai_infra", "enterprise_ai"],
+    "source_url": "https://example.com/demo"
+  },
+  {
+    "name": "AgentForge",
+    "website": "https://example.com/agentforge",
+    "description": "构建企业流程 Agent 平台，覆盖销售运营、客服质检、合同处理和内部知识工作流。",
+    "stage": "Seed",
+    "founded_year": 2024,
+    "founders": "连续创业者、企业 SaaS 架构师",
+    "business_model": "按席位订阅、流程模板市场分成和企业实施服务",
+    "tags": ["agent", "enterprise_ai", "ai_application"],
+    "source_url": "https://example.com/demo"
+  },
+  {
+    "name": "ModelFoundry",
+    "website": "https://example.com/modelfoundry",
+    "description": "为金融、制造和法律团队提供垂直模型微调、评测、安全对齐和模型托管服务。",
+    "stage": "Series A",
+    "founded_year": 2023,
+    "founders": "大模型研究员、前企业软件销售负责人",
+    "business_model": "模型定制项目费、托管费和年度维护合同",
+    "tags": ["model", "ai_infra", "enterprise_ai"],
+    "source_url": "https://example.com/demo"
+  },
+  {
+    "name": "CareCopilot AI",
+    "website": "https://example.com/carecopilot",
+    "description": "面向医疗机构的 AI 文书助手和患者随访 Copilot，强调人工复核、合规留痕和场景化部署。",
+    "stage": "Series A",
+    "founded_year": 2022,
+    "founders": "临床信息化专家、NLP 工程负责人",
+    "business_model": "机构订阅、实施服务和模块化增购",
+    "tags": ["ai_application", "healthcare"],
+    "source_url": "https://example.com/demo"
+  },
+  {
+    "name": "GuardrailOps",
+    "website": "https://example.com/guardrailops",
+    "description": "提供 AI 应用观测、红队测试、提示注入防护、输出审计和模型评测平台。",
+    "stage": "Seed",
+    "founded_year": 2024,
+    "founders": "安全工程师、模型评测研究员",
+    "business_model": "开发者 SaaS、企业安全套餐和评测报告服务",
+    "tags": ["ai_infra", "safety", "agent"],
+    "source_url": "https://example.com/demo"
+  }
+]
+

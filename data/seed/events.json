@@ -1,0 +1,69 @@
+[
+  {
+    "company_name": "Northstar Compute",
+    "event_type": "product",
+    "title": "Northstar Compute 发布推理调度和 GPU 成本优化套件",
+    "summary": "该产品面向企业模型团队，支持多云 GPU 调度、推理队列管理、成本监控和 SLA 告警。",
+    "published_at": "2026-05-10",
+    "source": "demo",
+    "url": "https://example.com/demo/northstar-product",
+    "raw_text": "GPU cluster inference scheduling enterprise SLA cost optimization",
+    "tags": ["compute", "ai_infra", "product"]
+  },
+  {
+    "company_name": "VectorLake",
+    "event_type": "product",
+    "title": "VectorLake 上线 RAG 召回评估与权限审计模块",
+    "summary": "新模块帮助企业知识库团队评估召回质量、答案可追溯性和敏感文档权限命中情况。",
+    "published_at": "2026-05-12",
+    "source": "demo",
+    "url": "https://example.com/demo/vectorlake-rag",
+    "raw_text": "RAG evaluation vector database enterprise knowledge base permissions audit",
+    "tags": ["rag", "ai_infra", "enterprise_ai"]
+  },
+  {
+    "company_name": "AgentForge",
+    "event_type": "financing",
+    "title": "AgentForge 完成种子轮融资，用于扩展企业流程 Agent 模板库",
+    "summary": "融资将用于销售运营、客服质检和合同处理场景的 Agent 模板研发。",
+    "published_at": "2026-05-16",
+    "source": "demo",
+    "url": "https://example.com/demo/agentforge-seed",
+    "raw_text": "seed financing enterprise workflow agent sales customer support contract automation",
+    "tags": ["agent", "financing", "enterprise_ai"]
+  },
+  {
+    "company_name": "ModelFoundry",
+    "event_type": "customer",
+    "title": "ModelFoundry 与制造企业合作落地质检知识模型",
+    "summary": "项目覆盖质检规范问答、异常归因、工艺文档检索和模型评测闭环。",
+    "published_at": "2026-05-20",
+    "source": "demo",
+    "url": "https://example.com/demo/modelfoundry-customer",
+    "raw_text": "manufacturing customer deployment vertical model fine tuning evaluation",
+    "tags": ["model", "customer", "enterprise_ai"]
+  },
+  {
+    "company_name": "CareCopilot AI",
+    "event_type": "product",
+    "title": "CareCopilot AI 增加随访任务管理和人工复核工作台",
+    "summary": "新版产品把 AI 生成建议纳入人工复核流程，并记录关键合规审计日志。",
+    "published_at": "2026-05-22",
+    "source": "demo",
+    "url": "https://example.com/demo/carecopilot-workbench",
+    "raw_text": "healthcare AI assistant follow-up workflow human review compliance audit",
+    "tags": ["ai_application", "healthcare", "product"]
+  },
+  {
+    "company_name": "GuardrailOps",
+    "event_type": "product",
+    "title": "GuardrailOps 发布 Agent 安全评测和提示注入检测功能",
+    "summary": "功能覆盖多轮对话风险回放、越权调用检测和模型输出审计。",
+    "published_at": "2026-05-25",
+    "source": "demo",
+    "url": "https://example.com/demo/guardrailops-agent-safety",
+    "raw_text": "agent safety eval red team prompt injection monitoring audit",
+    "tags": ["ai_infra", "safety", "agent"]
+  }
+]
+
